@@ -1,0 +1,1 @@
+Namespace(data_device='cuda', eval=False, images='images', model_path='output/figurines_seg_prune', n_views=100, num_classes=256, object_path='object_mask', random_init=False, resolution=1, sh_degree=3, source_path='/scratch/jiasi_root/jiasi98/zxuechen/dataset_segmentation/data/figurines', train_split=True, white_background=False)

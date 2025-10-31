@@ -1,0 +1,21 @@
+./tmp_data
+/room.ply
+git rm --cached room.ply
+*.png
+*.json
+*.ply
+./*.txt
+*.tar.gz
+./data/*
+/venv/*
+/env/*
+*.zip
+/bicycle*
+.env
+test.*
+*.pth
+*.pyc
+.DS_Store
+/light_gaussian
+/normalized_bw
+/__MACOSX

@@ -1,0 +1,14 @@
+{"time":"2025-04-11T17:20:21.130257153-04:00","level":"INFO","msg":"stream: starting","core version":"0.19.8","symlink path":"/home/bernerd/3DGS/GaussianGrouping/gaussian-grouping/wandb/offline-run-20250411_172020-6ewsrdx1/logs/debug-core.log"}
+{"time":"2025-04-11T17:20:21.246098184-04:00","level":"INFO","msg":"created new stream","id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:21.246128254-04:00","level":"INFO","msg":"stream: started","id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:21.246139384-04:00","level":"INFO","msg":"writer: Do: started","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:21.246223802-04:00","level":"INFO","msg":"sender: started","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:21.246241706-04:00","level":"INFO","msg":"handler: started","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:21.252761145-04:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-04-11T17:20:22.254637451-04:00","level":"INFO","msg":"stream: closing","id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:22.254998599-04:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-04-11T17:20:22.255479609-04:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-04-11T17:20:22.255538241-04:00","level":"INFO","msg":"handler: closed","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:22.255544598-04:00","level":"INFO","msg":"writer: Close: closed","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:22.255550652-04:00","level":"INFO","msg":"sender: closed","stream_id":"6ewsrdx1"}
+{"time":"2025-04-11T17:20:22.256555994-04:00","level":"INFO","msg":"stream: closed","id":"6ewsrdx1"}

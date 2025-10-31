@@ -1,0 +1,1 @@
+This repo contains chunk files specified to the bicycle scene (90k splats) only with no segmentation. Do not use it for other scenes!

@@ -1,0 +1,1 @@
+Namespace(sh_degree=3, source_path='/home/bernerd/3DGS/LightGaussian/utils/bicycle', model_path='/home/bernerd/3DGS/LightGaussian/bicycle_90000_v_important_score_sort_from180', images='images', resolution=-1, white_background=False, data_device='cuda', eval=True)
